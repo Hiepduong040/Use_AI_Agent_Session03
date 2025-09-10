@@ -1,0 +1,13 @@
+Sai lầm của sinh viên
+Việc sinh viên sử dụng AI để làm toàn bộ dự án là vi phạm đạo đức học thuật. Lập trình không chỉ đánh giá sản phẩm cuối mà còn quá trình tư duy, giải quyết vấn đề và kỹ năng cá nhân. Để AI thay thế hoàn toàn, sinh viên không chỉ gian lận với giảng viên mà còn tự hạn chế cơ hội học tập, thiếu trách nhiệm với bản thân. Điều này dẫn đến hậu quả như kỷ luật học đường, thiếu kỹ năng thực tế và phụ thuộc vào công nghệ, làm suy yếu tư duy độc lập.
+Hiệu quả của việc sử dụng AI như vậy
+Cách sử dụng AI này không hề hiệu quả. Mục tiêu học tập là phát triển kỹ năng lâu dài, không chỉ đạt kết quả tức thời. Dù AI tạo ra code chất lượng, nếu sinh viên không hiểu cách hoạt động, họ sẽ gặp khó khăn khi đối mặt với vấn đề thực tế. Hành động này giống như sao chép bài, mang lại kết quả ngắn hạn nhưng không giúp xây dựng năng lực.
+Lời khuyên cho sinh viên
+Sinh viên nên xem AI là công cụ hỗ trợ, không phải thay thế. Hãy tự phân tích vấn đề, viết code cơ bản, rồi dùng AI để kiểm tra lỗi hoặc gợi ý cải tiến. Ghi chép những gì học được từ AI và thảo luận với giảng viên về quy định sử dụng AI để đảm bảo minh bạch.
+Sử dụng AI công bằng và đúng mục tiêu học tập
+Để sử dụng AI đúng cách, sinh viên nên:
+Sử dụng AI để giải thích khái niệm, debug code hoặc tìm ý tưởng, nhưng tự viết code chính.
+Trích dẫn rõ ràng nếu sử dụng gợi ý từ AI.
+Tự giải thích lý do chọn giải pháp trong code để củng cố tư duy.
+Các trường nên đưa ra hướng dẫn cụ thể, như yêu cầu báo cáo cách sử dụng AI trong dự án, để đảm bảo tính công bằng và minh bạch.
+Mục tiêu học tập là phát triển kỹ năng và tư duy độc lập, không chỉ đạt điểm cao. Sử dụng AI đúng cách giúp sinh viên học hiệu quả mà vẫn giữ được giá trị học thuật.

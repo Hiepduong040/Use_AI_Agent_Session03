@@ -1,0 +1,31 @@
+Prompt 1:
+Prompt: Bạn là một trợ lý nghiên cứu học thuật. Hãy tóm tắt 4 lợi ích của việc đọc sách theo chủ đề “Quản lý thời gian”, giới hạn trong 5 dòng.
+Phân tích thành phần:
+
+Vai trò của AI (Role): Bạn là một trợ lý nghiên cứu học thuật → AI đóng vai trò như một người hỗ trợ nghiên cứu, cung cấp thông tin có tính học thuật.
+Nhiệm vụ (Task): Hãy tóm tắt 4 lợi ích của việc đọc sách theo chủ đề “Quản lý thời gian” → Yêu cầu AI tóm tắt các lợi ích cụ thể liên quan đến chủ đề quản lý thời gian.
+Chi tiết yêu cầu (Details): 4 lợi ích, giới hạn trong 5 dòng → Xác định số lượng lợi ích (4) và giới hạn độ dài (5 dòng).
+Đối tượng (Audience): Không nêu rõ, nhưng có thể suy ra là dành cho người quan tâm đến quản lý thời gian, có thể là sinh viên hoặc người học thuật.
+Định dạng/Phong cách (Format/Style): Tóm tắt, giới hạn trong 5 dòng → Yêu cầu phản hồi ngắn gọn, dạng tóm tắt, không yêu cầu định dạng cụ thể như bảng hay bullet.
+
+
+Prompt 2:
+Prompt: Hãy liệt kê 5 ứng dụng AI miễn phí giúp cải thiện kỹ năng viết và sáng tạo nội dung. Trình bày dưới dạng bảng có 2 cột: Tên – Mục đích sử dụng.
+Phân tích thành phần:
+
+Vai trò của AI (Role): Không nêu rõ vai trò cụ thể, mặc định AI là trợ lý thông tin chung.
+Nhiệm vụ (Task): Hãy liệt kê 5 ứng dụng AI miễn phí giúp cải thiện kỹ năng viết và sáng tạo nội dung → Yêu cầu AI liệt kê các ứng dụng AI với mục đích cụ thể.
+Chi tiết yêu cầu (Details): 5 ứng dụng AI miễn phí, giúp cải thiện kỹ năng viết và sáng tạo nội dung → Xác định số lượng (5), loại ứng dụng (miễn phí), và lĩnh vực (viết, sáng tạo nội dung).
+Đối tượng (Audience): Không nêu rõ, nhưng ngầm hiểu là người muốn cải thiện kỹ năng viết, có thể là sinh viên, nhà sáng tạo nội dung.
+Định dạng/Phong cách (Format/Style): Trình bày dưới dạng bảng có 2 cột: Tên – Mục đích sử dụng → Rõ ràng yêu cầu định dạng bảng với 2 cột cụ thể.
+
+
+Prompt 3:
+Prompt: Giải thích cách lên kế hoạch tuần hiệu quả cho sinh viên mới vào trường, dùng ví dụ cụ thể, trình bày bằng bullet point.
+Phân tích thành phần:
+
+Vai trò của AI (Role): Không nêu rõ vai trò, mặc định AI là trợ lý cung cấp thông tin.
+Nhiệm vụ (Task): Giải thích cách lên kế hoạch tuần hiệu quả → Yêu cầu AI giải thích quy trình lập kế hoạch tuần.
+Chi tiết yêu cầu (Details): Dùng ví dụ cụ thể → Yêu cầu minh họa bằng ví dụ thực tế.
+Đối tượng (Audience): Sinh viên mới vào trường → Rõ ràng hướng đến đối tượng là sinh viên mới, cần hướng dẫn dễ hiểu.
+Định dạng/Phong cách (Format/Style): Trình bày bằng bullet point → Yêu cầu định dạng danh sách gạch đầu dòng để rõ ràng, dễ theo dõi.

@@ -1,0 +1,8 @@
+Prompt gốc: “Giải thích cái này giúp mình với.”
+Prompt này không hiệu quả vì các lý do:
+
+Thiếu ngữ cảnh cụ thể: Từ “cái này” quá mơ hồ, không xác định được đối tượng cần giải thích (một khái niệm, một đoạn code, hay một vấn đề cụ thể). Điều này khiến AI khó đưa ra phản hồi đúng trọng tâm, có thể dẫn đến trả lời chung chung hoặc không liên quan.
+Không xác định mục tiêu hoặc định dạng: Prompt không chỉ rõ cần giải thích chi tiết, tóm tắt, liệt kê, hay minh họa bằng ví dụ. Người dùng cũng không nêu đối tượng (người mới học, chuyên gia) hay phong cách trả lời, dẫn đến phản hồi có thể không phù hợp với nhu cầu.
+
+Prompt cải tiến:
+"Bạn là một trợ giảng lập trình. Hãy giải thích khái niệm 'hàm' trong lập trình một cách dễ hiểu, dành cho người mới học, và minh họa bằng một ví dụ sử dụng ngôn ngữ Python. Ví dụ cần là một hàm đơn giản tính bình phương của một số, kèm lời giải thích ngắn gọn về cách hàm hoạt động. Trình bày dưới dạng danh sách gạch đầu dòng cho rõ ràng, không quá 150 từ."

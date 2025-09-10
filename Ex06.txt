@@ -1,0 +1,17 @@
+Phân tích vì sao kết quả trả về chưa hiệu quả
+Prompt gốc: "Viết giúp tôi một đoạn code xử lý chuỗi." dẫn đến phản hồi không tốt vì các lý do sau:
+
+Thiếu tính cụ thể: Prompt không chỉ rõ loại xử lý chuỗi nào (như đảo ngược, kiểm tra palindrome hay loại bỏ khoảng trắng), nên AI có thể đưa ra code đơn giản nhất (ví dụ chỉ in chuỗi), không phù hợp với mục tiêu học tập phức tạp hơn.
+Không định hướng phù hợp với người dùng: Không có ngữ cảnh về trình độ (người mới học hay nâng cao) hoặc ngôn ngữ lập trình (Python, C++), dẫn đến code quá cơ bản, thiếu giá trị thực tế và không liên kết với nội dung đang học, làm giảm hiệu quả hỗ trợ.
+
+Những gì còn thiếu trong prompt
+Prompt gốc thiếu các yếu tố quan trọng để hướng dẫn AI:
+
+Vai trò của AI (ví dụ: trợ giảng lập trình).
+Mục tiêu cụ thể (loại xử lý chuỗi gì, như đảo ngược hoặc kiểm tra palindrome).
+Ngữ cảnh (trình độ người học, mục đích học tập, ngôn ngữ lập trình).
+Yêu cầu ví dụ minh họa (code kèm giải thích hoặc test case).
+Định dạng trình bày (danh sách gạch đầu dòng, code block để dễ đọc).
+
+Prompt mới được viết lại
+"Bạn là một trợ giảng lập trình chuyên hỗ trợ người mới học. Hãy viết một đoạn code xử lý chuỗi bằng ngôn ngữ Python, với mục tiêu cụ thể là kiểm tra xem chuỗi có phải là palindrome (đọc xuôi ngược đều giống nhau) không. Giả sử người dùng là sinh viên mới học lập trình, mục đích là ôn tập xử lý chuỗi để áp dụng trong dự án cá nhân. Đưa ra ví dụ minh họa với ít nhất 2 chuỗi test (một palindrome và một không phải), kèm giải thích ngắn gọn về cách code hoạt động. Trình bày dưới dạng danh sách gạch đầu dòng: mô tả vấn đề, code, ví dụ chạy, và lưu ý."

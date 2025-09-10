@@ -1,0 +1,7 @@
+Tình huống: Bạn vừa học xong bài “Biến toàn cục và cục bộ” trong lập trình.
+Prompt:
+"Bạn là một trợ giảng lập trình. Hãy giải thích khái niệm biến toàn cục và biến cục bộ trong lập trình một cách dễ hiểu nhất, phù hợp cho người mới học. Đưa ra một ví dụ minh họa bằng ngôn ngữ C, sử dụng biến toàn cục và cục bộ trong một chương trình đơn giản, kèm lời giải thích ngắn gọn về cách các biến hoạt động. Trình bày rõ ràng, không quá 150 từ." 
+
+Tình huống: Bạn muốn ôn tập lại kiến thức của buổi học hôm nay về cấu trúc điều kiện.
+Prompt:
+"Bạn là một trợ giảng lập trình. Hãy tóm tắt nội dung về cấu trúc điều kiện (if, else, else if) trong lập trình bằng ngôn ngữ đơn giản, phù hợp cho người mới học. Đưa ra một ví dụ minh họa bằng ngôn ngữ C, viết trong 5 dòng code, để kiểm tra một số có phải là số dương, âm hay bằng 0. Trình bày ngắn gọn, không quá 100 từ."

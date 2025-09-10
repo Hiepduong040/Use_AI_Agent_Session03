@@ -1,0 +1,57 @@
+🔹 Bước 1: Viết 3 loại prompt khác nhau
+1. Role Prompting
+
+👉 Prompt:
+“Bạn là một giảng viên đại học ngành Khoa học Máy tính. Hãy giải thích cho sinh viên năm nhất cách học lập trình hiệu quả.”
+
+2. Format Prompting
+
+👉 Prompt:
+“Hãy giải thích cách học lập trình hiệu quả trong 5 bullet points ngắn gọn.”
+
+3. Context Prompting
+
+Prompt:
+“Hãy giải thích cách học lập trình hiệu quả cho một sinh viên mới bắt đầu học Python tại trường đại học, người chưa có kiến thức về lập trình, cần lời khuyên thực tế để bắt đầu.”
+
+Bước 2: Giả định chạy thử với AI (câu trả lời mẫu)
+1. Role Prompting (Giảng viên)
+
+Bắt đầu từ những khái niệm cơ bản như biến, vòng lặp, hàm.
+
+Luôn thực hành song song khi học lý thuyết.
+
+Đọc tài liệu chính thống và kết hợp với video giảng dạy.
+
+Hãy làm bài tập nhỏ mỗi ngày thay vì chờ đến kỳ thi.
+
+Thảo luận nhóm và hỏi giảng viên khi gặp khó khăn.
+
+2. Format Prompting (Bullet points)
+
+Học khái niệm cơ bản trước khi đi sâu.
+
+Thực hành viết code hằng ngày.
+
+Làm dự án nhỏ để áp dụng.
+
+Đọc tài liệu và tham khảo cộng đồng.
+
+Kiên nhẫn, luyện tập đều đặn.
+
+3. Context Prompting (Sinh viên mới học Python)
+
+Bắt đầu với cú pháp cơ bản: print(), biến, toán tử, vòng lặp.
+
+Mỗi ngày hãy viết một đoạn code nhỏ, ví dụ: tính tổng 1–100.
+
+Dùng các nền tảng như Jupyter Notebook hoặc Google Colab để dễ thử nghiệm.
+
+Hãy tham gia nhóm học tập để hỏi khi gặp lỗi.
+
+Đặt mục tiêu thực tế: trong 1 tháng đầu, viết được một chương trình Python đơn giản như máy tính bỏ túi.
+ Bước 3: So sánh 3 kết quả:
+Loại Prompt	Điểm mạnh	Hạn chế	Khi nào nên dùng
+Role Prompting	Có chiều sâu, phù hợp ngữ cảnh giảng dạy, mang tính định hướng.	Có thể hơi dài, nhiều lý thuyết.	Khi cần lời khuyên từ “chuyên gia” hay vai trò cụ thể.
+Format Prompting	Ngắn gọn, dễ đọc, tập trung ý chính.	Thiếu ví dụ cụ thể, hơi chung chung.	Khi cần tóm tắt nhanh, slide thuyết trình, note học tập.
+Context Prompting	Rất thực tế, phù hợp với tình huống cụ thể (sinh viên mới học Python).	Hạn chế trong tính khái quát (khó áp dụng cho người học ngôn ngữ khác).	Khi muốn AI “đóng vai” hướng dẫn đúng đối tượng, sát tình huống.

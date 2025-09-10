@@ -1,0 +1,3 @@
+Prompt nào hiệu quả hơn? Prompt 2 hiệu quả hơn rõ rệt.
+Vì sao? Prompt 2 chỉ rõ vai trò (trợ lý quản lý thời gian), đối tượng (sinh viên mới), và yêu cầu cụ thể (danh sách, ưu tiên, thời gian, lưu ý), dẫn đến phản hồi chi tiết, dễ hiểu, và thực tế. Prompt 1 quá chung chung, thiếu ngữ cảnh và định hướng, khiến phản hồi không đủ cụ thể để áp dụng.
+Rút ra bài học: Viết prompt cần xác định rõ vai trò, đối tượng, mục tiêu (như liệt kê, minh họa), và định dạng (như bảng, bullet point) để đảm bảo phản hồi đầy đủ, phù hợp, và hữu ích. Càng chi tiết, càng dễ nhận được kết quả chất lượng. 

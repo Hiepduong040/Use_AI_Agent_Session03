@@ -1,0 +1,17 @@
+Bước 1: Viết một prompt đơn giản
+Prompt đơn giản:
+“Giải thích khái niệm Machine Learning.”
+
+Bước 2: Phân tích phản hồi của AI
+Phản hồi mẫu từ AI (dự đoán dựa trên prompt đơn giản):
+"Machine Learning là một nhánh của trí tuệ nhân tạo, nơi máy tính học từ dữ liệu mà không cần lập trình rõ ràng. Nó bao gồm các thuật toán như supervised learning, unsupervised learning và reinforcement learning, giúp dự đoán hoặc phân loại dữ liệu."
+
+Phân tích:
+
+Giải thích quá chung chung: Có, phản hồi chỉ định nghĩa cơ bản và liệt kê loại thuật toán mà không đi sâu vào cách hoạt động hoặc ứng dụng, khiến nó giống như định nghĩa từ sách vở chứ không dễ áp dụng.
+Không có ví dụ cụ thể: Có, không đưa ra bất kỳ ví dụ thực tế nào (như dự đoán giá nhà hoặc nhận diện hình ảnh), làm giảm tính minh họa và khó hình dung cho người đọc.
+Không rõ ràng cho người mới học: Có, sử dụng thuật ngữ chuyên môn như "supervised learning" mà không giải thích đơn giản, khiến người mới bắt đầu dễ bị rối và không nắm bắt được ý chính.
+Bước 3: Viết lại prompt mới
+Prompt mới:
+"Bạn là giảng viên đại học chuyên về AI. Hãy giải thích khái niệm Machine Learning một cách đơn giản, dành cho người mới bắt đầu học lập trình AI cơ bản. Giới hạn giải thích dưới 200 từ, và bao gồm ít nhất 1 ví dụ minh họa thực tế. Trình bày dưới dạng gạch đầu dòng để dễ theo dõi."
+

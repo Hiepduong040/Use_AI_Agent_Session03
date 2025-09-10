@@ -1,0 +1,7 @@
+Quan sát kết quả:
+
+Số lượng ngôn ngữ: Kết quả liệt kê 7 ngôn ngữ, đạt yêu cầu về số lượng (5–7 ngôn ngữ).
+Định dạng: Kết quả chỉ liệt kê tên ngôn ngữ trong một đoạn văn, không sử dụng gạch đầu dòng hoặc danh sách số, dẫn đến thiếu rõ ràng và khó theo dõi.
+Hạn chế: Không có mô tả hay thông tin bổ sung về các ngôn ngữ, khiến phản hồi thiếu chiều sâu và không hữu ích cho người mới học hoặc cần thông tin cụ thể. 
+
+Prompt cải tiến: “Hãy liệt kê 7 ngôn ngữ lập trình phổ biến nhất hiện nay, trình bày dưới dạng danh sách đánh số, kèm theo một câu mô tả ngắn gọn về mục đích chính hoặc đặc điểm nổi bật của mỗi ngôn ngữ.”
